@@ -1,4 +1,3 @@
--### [index.php](https://github.com/VKCOM/bot-example-php/blob/master/html/index.php)
 +### [index.php](https://github.com/VKCOM/bot-example-php/blob/master/www/index.php)
  Обработка событий Callback API. В нашем примере обрабатываются два события:
  - *confirmation* — уведомление для подтверждения адреса сервера;
